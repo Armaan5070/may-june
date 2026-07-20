@@ -1,14 +1,15 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Personal Portfolio</title>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Armaan Choudhary | Personal Portfolio</title>
+<link rel="stylesheet" href="style.css">
 </head>
 <body>
+
     <header>
-        <section>
-            <h1>Personal Portfolio</h1></section>
+        <div class="logo">Armaan.dev</div>
         <nav>
             <ul>
                 <li><a href="#home">Home</a></li>
@@ -23,84 +24,107 @@
     <main>
         <section id="home">
             <h1>Armaan Choudhary</h1>
-            <p>I am a passionate Web Developer who enjoys building responsive, user-friendly, and modern web applications. I'm always eager to learn, improve my skills, and turn ideas into seamless digital experiences. This portfolio highlights my projects, technical skills, and journey as a developer.</p>
+            <p>I am a passionate Web Developer who enjoys building responsive, user-friendly, and modern web applications. I'm always eager to learn, improve my skills, and turn ideas into seamless digital experiences.</p>
         </section>
 
         <section id="about">
-            <h2>Education</h2>
-            <div class="education">
-                <h3>Indian Institute of Information Technology, Vadodara</h3>
-                <h4>BTech CSE</h4>
-                <p>8.4 CPI (Sem IV)</p>
-            </div>
-            <h2>Interests</h2>
-            <div class="interests">
-                <ul>
-                    <li>Web Development</li>
-                    <li>Problem Solving</li>
-                    <li>UI/UX Design</li>
-                    <li>Learning 3D Software and tech</li>
-                    <li>Team Learning</li>
-                </ul>
+            <h2>About Me</h2>
+            <div class="about-grid">
+                <div class="card">
+                    <h3>Education</h3>
+                    <h4 style="color: var(--accent); margin-top: 0.5rem;">Indian Institute of Information Technology, Vadodara</h4>
+                    <p><strong>Degree:</strong> BTech CSE</p>
+                    <p><strong>CPI:</strong> 8.4 (Sem IV)</p>
+
+                </div>
+                <div class="card">
+                    <h3>Interests</h3>
+                    <ul class="interests-list">
+                        <li>Web Development</li>
+                        <li>Problem Solving</li>
+                        <li>UI/UX Design</li>
+                        <li>3D Software & Tech</li>
+                        <li>Team Learning</li>
+                    </ul>
+                </div>
             </div>
         </section>
 
         <section id="skills">
-            <h1>Technical Skills</h1>
-                <strong>Languages:</strong>
-                <p>C, C++, Js, C#</p>
-                
-                <strong>Libraries:</strong>
-                <p>React, GSAP</p>
-                
-                <strong>Framewrorks:</strong>
-                <p>Express, NextJs</p>
-                
-                <strong>Databases:</strong>
-                <p>MySQL, Mongodb, Prisma</p>
-                
-                <strong>Core CS:</strong>
-                <p>DSA, OOP</p>
-                <strong>Other:</strong>
-                <p>Unity, Blender</p>  
+            <h2>Technical Skills</h2>
+            <div class="skills-grid">
+                <div class="card skill-card">
+                    <strong>Languages</strong>
+                    <p>C, C++, JavaScript, C#</p>
+                </div>
+                <div class="card skill-card">
+                    <strong>Libraries</strong>
+                    <p>React, GSAP</p>
+                </div>
+                <div class="card skill-card">
+                    <strong>Frameworks</strong>
+                    <p>Express, Next.js</p>
+                </div>
+                <div class="card skill-card">
+                    <strong>Databases</strong>
+                    <p>MySQL, MongoDB, Prisma</p>
+                </div>
+                <div class="card skill-card">
+                    <strong>Core CS</strong>
+                    <p>DSA, OOP</p>
+                </div>
+                <div class="card skill-card">
+                    <strong>Other Tools</strong>
+                    <p>Unity, Blender</p>
+                </div>
+            </div>
         </section>
 
         <section id="projects">
-            <h1>Projects</h1>
-            <ul>
-                <li>Animals(HTML, CSS, Js)
-                    <p>Static website showing details about animals on search</p>
-                    <a href="https://armaan1286.github.io/Animals/">Animals</a>
-                </li>
-                <li>
-                    Expense Tracker(C), Group Project
-                    <p>Console Expense tracking application</p>
-                    <a href="https://github.com/ojasdhargave-iiitv/expensetrackerproject">Expense Tracker</a>
-                </li>
-                <li>
-                    Blade and Brain(C#, Unity), Group Project
-                    <p>Simple 2d Platformer game level built with unity engine</p>
-                    <a href="https://github.com/SatyamCode12/ProjectGameDev">Blade & Brain</a>
-                </li>
-                <li>
-                    Market (React, Node, Express, prisma)
-                    <p>A simple Ecommerce Platform (Currently Building)</p>
-                    <a href="https://github.com/Armaan5070/market/">Market</a>
-                </li>
-            </ul>
-        </section>
-        <footer>
-            <section id="contact">
-                <h1>Contact me</h1>
-                <p>
-                    email: kashverarmaan@gmail.com
-                </p>
-                <p>
+            <h2>Projects</h2>
+            <div class="projects-grid">
+                <div class="card project-card">
+                    <div>
+                        <h3>Animals</h3>
+                        <p>Static website showing details about animals on search using HTML, CSS, and JS.</p>
+                    </div>
+                    <a class="project-link" href="https://armaan1286.github.io/Animals/" target="_blank">View Project</a>
+                </div>
 
-                    &copy; All Rights Reserverd 2026
-                </p>
-            </section>
-        </footer>
+                <div class="card project-card">
+                    <div>
+                        <h3>Expense Tracker</h3>
+                        <p>Console-based expense tracking application built in C as a group project.</p>
+                    </div>
+                    <a class="project-link" href="https://github.com/ojasdhargave-iiitv/expensetrackerproject" target="_blank">View Source</a>
+                </div>
+
+                <div class="card project-card">
+                    <div>
+                        <h3>Blade and Brain</h3>
+                        <p>A simple 2D platformer game level built using C# and the Unity Engine.</p>
+                    </div>
+                    <a class="project-link" href="https://github.com/SatyamCode12/ProjectGameDev" target="_blank">View Source</a>
+                </div>
+
+                <div class="card project-card">
+                    <div>
+                        <h3>Market (E-Commerce)</h3>
+                        <p>A simple full-stack e-commerce platform built with React, Node, Express, and Prisma.</p>
+                    </div>
+                    <a class="project-link" href="https://github.com/Armaan5070/market/" target="_blank">View Source</a>
+                </div>
+            </div>
+        </section>
     </main>
+
+    <footer>
+        <section id="contact">
+            <h2>Get In Touch</h2>
+            <p>Email: <a href="mailto:kashverarmaan@gmail.com">kashverarmaan@gmail.com</a></p>
+            <p>&copy; 2026 Armaan Choudhary. All Rights Reserved.</p>
+        </section>
+    </footer>
+
 </body>
 </html>
