@@ -1,0 +1,134 @@
+@import url('https://fonts.googleapis.com/css2?family=Baloo+Bhai+2&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    min-height: 100vh;
+    width: 100vw;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-family: "Baloo Bhai 2", sans-serif;
+    background-color: rgb(237, 229, 229);
+    padding: 1rem;
+}
+
+.container {
+    width: 100%;
+    max-width: 600px;
+    padding: 1.5rem;
+    border: 2px solid black;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    background-color: white;
+    border-radius: 12px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+}
+
+.search {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 0.75rem;
+    margin-top: 1rem;
+    width: 100%;
+    flex-wrap: wrap;
+}
+
+#searchinput {
+    padding: 0.5rem;
+    flex: 1 1 60%;
+    min-width: 200px;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+    font-size: 1rem;
+}
+
+.searchbutton {
+    padding: 0.5rem 1rem;
+    flex: 1 1 auto;
+    min-width: 100px;
+    cursor: pointer;
+    background-color: #4a90e2;
+    color: white;
+    border: none;
+    border-radius: 6px;
+    transition: background-color 0.3s ease;
+}
+
+.searchbutton:hover {
+    background-color: #357acd;
+}
+
+.main {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    width: 100%;
+    margin-top: 1rem;
+}
+
+.emoji {
+    width: 100%;
+    max-width: 200px;
+    height: auto;
+    
+}
+
+.main p {
+    font-size: 1.2rem;
+    text-align: center;
+    margin-bottom: 0.5rem;
+}
+
+.report {
+    width: 100%;
+    border: 2px solid black;
+    margin-top: 1.5rem;
+    padding: 1rem;
+    text-align: center;
+    border-radius: 8px;
+    background-color: #f6f6f6;
+    font-size: 1rem;
+}
+
+.temp {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 2rem;
+    flex-wrap: wrap;
+}
+
+/* ✅ Mobile responsive improvements */
+@media (max-width: 600px) {
+    .search {
+        flex-direction: column;
+        gap: 0.75rem;
+    }
+
+    #searchinput,
+    .searchbutton {
+        width: 100%;
+    }
+
+    .main p {
+        font-size: 1rem;
+    }
+
+    .emoji {
+        max-width: 80%;
+    }
+
+    .temp {
+        gap: 1rem;
+        flex-direction: column;
+    }
+}
