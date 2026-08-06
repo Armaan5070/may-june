@@ -1,9 +1,9 @@
-import {API_KEY} from "./config.js"
+import {WEATHER_API_KEY} from "./config.js"
 async function getWeather() {
     try {
         let city = document.body.querySelector("#searchinput").value;
         let place = document.body.querySelector(".city");
-        const response = await fetch(`https://api.openweathermap.org/data/2.5/weather?q=${city}&APPID=${API_KEY}`)
+        const response = await fetch(`https://api.openweathermap.org/data/2.5/weather?q=${city}&APPID=${WEATHER_API_KEY}`)
         // console.log(response)
         const data = await response.json();
         if (!response.ok) {

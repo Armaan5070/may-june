@@ -1,0 +1,33 @@
+body{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    height: 90vh;
+}
+
+.container{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 50px;
+}
+
+.item{
+    font-size: xx-large;
+    border: none;
+    padding: 5px 10px;
+    border-radius: 12px;
+   
+}
+
+.item>a{
+ text-decoration: none;
+ color: white;
+}
+.movie{
+    background-color: black;
+}
+.weather{
+    background-color: red;
+}
